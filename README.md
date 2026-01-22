@@ -1,19 +1,33 @@
 # Hello, I'm Clyde👋
 <a href="https://www.linkedin.com/in/ac-quiber/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-Aspiring SOC Analyst | Blue Team | Networking & Systems Background | Continuous Learner
+Aspiring SOC Analyst
 
 ## Objective
-Seeking to transition into a SOC Analyst role within the cybersecurity field. With a background in networking and systems, I’ve been building hands-on experience in security monitoring, log analysis, and alert triage through labs and simulations. I’m eager to support incident detection and response efforts while continuing to grow my skills in blue team operations and threat analysis.
+Seeking to transition into a SOC Analyst role with a strong background in networking and systems. Actively building hands-on experience in security monitoring, log analysis, and alert triage through SOC labs and simulated environments. Motivated to support incident detection and response operations while continuously developing blue team and incident response skills.
 
 
 ## Skills
 
 ### Defensive Security:
-Security Operations (SOC) · Alert Triage & Investigation · SIEM · EDR · Log Analysis (Endpoint, Network, Email) · Threat Detection · Incident Response · Threat Intelligence
+- Alert Triage & Incident Investigation
+- SIEM (Splunk, Elastic, Wazuh)
+- EDR & Endpoint Telemetry Analysis
+- Log Analysis (Endpoint, Network, Email)
+- Threat Detection & MITRE ATT&CK Mapping
+- Incident Escalation & SOC Playbooks
 
 ### Offensive Security:  
-Web Pentesting · Network Pentesting · Active Directory Pentesting · Vulnerability Assessment
+- Web & Network Penetration Testing
+- Vulnerability Assessment
+- Active Directory Attacks & Enumeration
+
+### Network & Systems
+- TCP/IP, Routing & Switching
+- DNS, DHCP, VLANs
+- Active Directory Administration
+- Windows & Linux
+- Virtualization (VMware/VirtualBox)
 
 
 ## Tools
@@ -28,7 +42,7 @@ Web Pentesting · Network Pentesting · Active Directory Pentesting · Vulnerabi
 | BOSS of the SOC v1 (2015) – Web Site Defacement Investigation | <a href="https://medium.com/@kuraido/boss-of-the-soc-v1-2015-web-site-defacement-writeup-9e04f96d5c24">Web Site Defacement Investigation Writeup</a>|
 
 
-## Certifications
+## Certifications & Trainings
 
 | Certifications                                         | Link         |
 |-----------------------------------------------|----------------------------|
