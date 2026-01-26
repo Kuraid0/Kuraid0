@@ -16,6 +16,8 @@ Seeking to transition into a SOC Analyst role with a strong background in networ
 - Log Analysis (Endpoint, Network, Email)
 - Threat Detection & MITRE ATT&CK Mapping
 - Incident Escalation & SOC Playbooks
+- SOAR Automation
+- Threat Intelligence
 
 ### Offensive Security:  
 - Web & Network Penetration Testing
@@ -38,8 +40,9 @@ Seeking to transition into a SOC Analyst role with a strong background in networ
 ## Projects
 | Associated Project                                         | Link         |
 |-----------------------------------------------|----------------------------|
-| SOC Automation Project          | <a href="https://medium.com/@kuraido/soc-automation-project-home-lab-building-a-detection-and-response-lab-with-sysmon-wazuh-fb38e19e9e45">SOC Automation Lab</a>|
-| BOSS of the SOC v1 (2015) – Web Site Defacement Investigation | <a href="https://medium.com/@kuraido/boss-of-the-soc-v1-2015-web-site-defacement-writeup-9e04f96d5c24">Web Site Defacement Investigation Writeup</a>|
+| SOC Automation Project          | <a href="https://medium.com/@kuraido/soc-automation-project-home-lab-building-a-detection-and-response-lab-with-sysmon-wazuh-fb38e19e9e45">Medium Link</a>|
+| BOSS of the SOC v1 (2015) – Web Site Defacement Investigation | <a href="https://medium.com/@kuraido/boss-of-the-soc-v1-2015-web-site-defacement-writeup-9e04f96d5c24">Medium Link</a>|
+| SOC Automation 2.0: End-to-End Detection & Response          | <a href="https://medium.com/@kuraido/soc-automation-2-0-20da7d4d1fe1">Medium Link</a>|
 
 
 ## Certifications & Trainings
